@@ -1,1 +1,35 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="D3Ve#}|sGp{y`8.m)*?$" x="0" y="0"></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="ME.9}x=ao=Jzt)f*WP6Q">mySprite</variable><variable type="KIND_SpriteKind" id="sDhVdw#;SIhdi#S7!h;T">Player</variable><variable type="KIND_SpriteKind" id="s3Yr6Cxz=!UaPy-cx;F`">Projectile</variable><variable type="KIND_SpriteKind" id="!:rnOulNuGExlhQYacO:">Food</variable><variable type="KIND_SpriteKind" id="PB)WE8K,R26VCIE8Y6U,">Enemy</variable></variables><block type="pxt-on-start" id="D3Ve#}|sGp{y`8.m)*?$" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="2S5szD%!)l%qd(|?05;/"><field name="VAR" id="ME.9}x=ao=Jzt)f*WP6Q">mySprite</field><value name="VALUE"><shadow type="math_number" id="LsfO*dV3|DEJ0@T46!s8"><field name="NUM">0</field></shadow><block type="spritescreate" id="ae0|`186:,RweDVxswZK"><value name="img"><shadow type="screen_image_picker" id=")(24Qt8Q@(_s]_?B|65E"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="M)|^$Dsu:{n3^Z}zVsA8"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block><block type="spritescreatenoset" id="Mzoux,UYQrF.pPk1`xzW" disabled-reasons="ORPHANED_BLOCK,MANUALLY_DISABLED" x="118" y="141"><value name="img"><shadow type="screen_image_picker" id="Iu1yzx)znv6EbNhhSh(1" disabled-reasons="MANUALLY_DISABLED"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="9FcC.ikb=)T*w6)ee%M?" disabled-reasons="MANUALLY_DISABLED"><field name="MEMBER">Player</field></shadow></value></block></xml>
